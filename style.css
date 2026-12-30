@@ -496,6 +496,7 @@ a.btn:active { transform: scale(0.98); }
 .timeline__item:last-child::after { display: none; }
 .card p.timeline__period { color: var(--accent); font-size: 0.8rem; font-weight: 800; }
 
+.education-list { display: grid; gap: var(--gap); }
 .education { display: flex; flex-wrap: wrap; gap: 1.25rem; align-items: center; }
 .education .card__icon { margin: 0; }
 .education h3 { font-size: 1.25rem; }

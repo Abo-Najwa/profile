@@ -47,12 +47,9 @@ To add a live link to a placeholder project, fill its entry in `CONFIG.links`
 The page title and description also appear in the `<head>` of `index.html` (for search
 engines and link previews) and in `CONFIG.seo`. Change both.
 
-## Publishing with GitHub Pages
+## Live site
 
-1. Create a repository, for example `portfolio`.
-2. Upload all the files in this folder.
-3. In the repository: **Settings → Pages → Deploy from a branch → `main` / root**.
-4. The site appears at `https://abo-najwa.github.io/portfolio/`.
+<https://abo-najwa.github.io/profile/>
 
 ## Notes
 
