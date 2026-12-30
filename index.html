@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<!--
+  Text editing guide: every translatable element holds its English text inside
+  the tag and its Arabic text in data-ar="…". Edit both side by side.
+  Links, projects, experience and contact details live in script.js (CONFIG).
+-->
+<html lang="en" dir="ltr" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+
+  <title>Abdulaziz Ali Al-Oruwi | Accounting &amp; Technology Professional · ERP Developer</title>
+  <meta name="description" content="Portfolio of Abdulaziz Ali Al-Oruwi, an accounting and technology professional and ERP developer based in Makkah, Saudi Arabia.">
+  <meta name="author" content="Abdulaziz Ali Al-Oruwi">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#0a1224">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Abdulaziz Ali Al-Oruwi | Accounting &amp; Technology Professional · ERP Developer">
+  <meta property="og:description" content="Financial accounting, business operations and software development. Based in Makkah, Saudi Arabia.">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="ar_SA">
+  <meta name="twitter:card" content="summary">
+
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+
+  <!-- Web fonts are optional: without a connection the system fonts are used. -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Applies the saved theme and language before first paint. -->
+  <script>
+    (function () {
+      var root = document.documentElement;
+      var read = function (key) { try { return localStorage.getItem(key); } catch (e) { return null; } };
+      var lang = new URLSearchParams(location.search).get("lang") || read("lang") ||
+        ((navigator.language || "").indexOf("ar") === 0 ? "ar" : "en");
+      lang = lang === "ar" ? "ar" : "en";
+      root.lang = lang;
+      root.dir = lang === "ar" ? "rtl" : "ltr";
+      root.dataset.theme = read("theme") === "light" ? "light" : "dark";
+    })();
+  </script>
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+  <!-- Icon sprite (inline so it also works when opened from disk) -->
+  <svg xmlns="http://www.w3.org/2000/svg" class="sprite" aria-hidden="true">
+    <symbol id="i-github" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.76 2.69 1.25 3.35.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.09 0 4.42-2.69 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></symbol>
+    <symbol id="i-linkedin" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+    <symbol id="i-up" viewBox="0 0 24 24"><path d="M12 19V5M5 12l7-7 7 7"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M19 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1h5"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-7-5.6-7-11a7 7 0 0 1 14 0c0 5.400-7 11-7 11Z"/><circle cx="12" cy="10" r="2.500"/></symbol>
+    <symbol id="i-cap" viewBox="0 0 24 24"><path d="m2 9 10-5 10 5-10 5L2 9Z"/><path d="M6 11.500V16c0 1.500 2.700 3 6 3s6-1.500 6-3v-4.500M22 9v5"/></symbol>
+    <symbol id="i-calculator" viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 7h8M8 12h.01M12 12h.01M16 12h.01M8 16h.01M12 16h.01M16 16h.01"/></symbol>
+    <symbol id="i-box" viewBox="0 0 24 24"><path d="m12 3 8 4.500v9L12 21l-8-4.500v-9L12 3Z"/><path d="m4 7.500 8 4.500 8-4.500M12 12v9"/></symbol>
+    <symbol id="i-warehouse" viewBox="0 0 24 24"><path d="M3 21V9l9-5 9 5v12"/><path d="M7 21v-8h10v8M7 17h10"/></symbol>
+    <symbol id="i-cart" viewBox="0 0 24 24"><path d="M3 4h2l2.500 11h11L21 8H6"/><circle cx="9" cy="20" r="1.300"/><circle cx="17" cy="20" r="1.300"/></symbol>
+    <symbol id="i-invoice" viewBox="0 0 24 24"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2V3Z"/><path d="m9 11 2 2 4-4"/></symbol>
+    <symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 4v16M7 20h10M5 7h14M5 7l-3 7a3 3 0 0 0 6 0L5 7ZM19 7l-3 7a3 3 0 0 0 6 0l-3-7Z"/></symbol>
+    <symbol id="i-layers" viewBox="0 0 24 24"><path d="m12 3 9 5-9 5-9-5 9-5Z"/><path d="m3 13 9 5 9-5"/></symbol>
+    <symbol id="i-trend" viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8M15 7h6v6"/></symbol>
+    <symbol id="i-code" viewBox="0 0 24 24"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></symbol>
+    <symbol id="i-database" viewBox="0 0 24 24"><ellipse cx="12" cy="5.500" rx="7" ry="2.500"/><path d="M5 5.500v13c0 1.400 3.100 2.500 7 2.500s7-1.100 7-2.500v-13M5 12c0 1.400 3.100 2.500 7 2.500s7-1.100 7-2.500"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.500 2.500 3.500 5.500 3.500 9s-1 6.500-3.500 9c-2.500-2.500-3.500-5.500-3.500-9s1-6.500 3.500-9Z"/></symbol>
+    <symbol id="i-coins" viewBox="0 0 24 24"><ellipse cx="9" cy="7" rx="6" ry="3"/><path d="M3 7v5c0 1.700 2.700 3 6 3M15 7v3"/><ellipse cx="15" cy="14" rx="6" ry="3"/><path d="M9 14v4c0 1.700 2.700 3 6 3s6-1.300 6-3v-4"/></symbol>
+    <symbol id="i-clipboard" viewBox="0 0 24 24"><path d="M9 4H6v17h12V4h-3"/><rect x="9" y="2.500" width="6" height="3.500" rx="1"/><path d="m9 13 2 2 4-4"/></symbol>
+    <symbol id="i-plug" viewBox="0 0 24 24"><path d="M9 3v5M15 3v5M6 8h12v3a6 6 0 0 1-12 0V8ZM12 17v4"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3 5 6v5c0 4.500 3 8.200 7 10 4-1.800 7-5.500 7-10V6l-7-3Z"/><path d="m9 12 2 2 4-4"/></symbol>
+    <symbol id="i-prev" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></symbol>
+    <symbol id="i-next" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+  </svg>
+
+  <a class="skip-link" href="#main" data-ar="تخطَّ إلى المحتوى">Skip to content</a>
+
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a class="brand" href="#home">
+        <span class="brand__mark" aria-hidden="true">AA</span>
+        <span class="brand__name" data-ar="عبدالعزيز العروي">Abdulaziz Al-Oruwi</span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Main" data-ar-label="التنقل الرئيسي">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="#home" data-ar="الرئيسية">Home</a></li>
+          <li><a class="nav__link" href="#about" data-ar="نبذة عني">About</a></li>
+          <li><a class="nav__link" href="#skills" data-ar="المهارات">Skills</a></li>
+          <li><a class="nav__link" href="#technical" data-ar="التقنية">Tech</a></li>
+          <li><a class="nav__link" href="#projects" data-ar="المشاريع">Projects</a></li>
+          <li><a class="nav__link" href="#experience" data-ar="الخبرة">Experience</a></li>
+          <li><a class="nav__link" href="#education" data-ar="التعليم">Education</a></li>
+          <li><a class="nav__link" href="#contact" data-ar="تواصل">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header__actions">
+        <a class="icon-btn header__social" data-link="linkedin" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-linkedin"/></svg></a>
+        <a class="icon-btn header__social" data-link="github" aria-label="GitHub" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg></a>
+        <button class="icon-btn lang-btn" id="langToggle" type="button">العربية</button>
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="Switch to light mode">
+          <svg class="icon icon--sun" aria-hidden="true"><use href="#i-sun"/></svg>
+          <svg class="icon icon--moon" aria-hidden="true"><use href="#i-moon"/></svg>
+        </button>
+        <button class="icon-btn menu-btn" id="menuToggle" type="button" aria-controls="nav" aria-expanded="false" aria-label="Menu" data-ar-label="القائمة">
+          <svg class="icon icon--menu" aria-hidden="true"><use href="#i-menu"/></svg>
+          <svg class="icon icon--close" aria-hidden="true"><use href="#i-close"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- 1. Hero -->
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="container hero__inner">
+        <div class="hero__content" data-reveal>
+          <p class="pill">
+            <svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg>
+            <span data-ar="مكة المكرمة، المملكة العربية السعودية">Makkah, Saudi Arabia</span>
+          </p>
+          <h1 class="hero__title" id="hero-title" data-ar="عبدالعزيز علي العروي">Abdulaziz Ali Al-Oruwi</h1>
+          <p class="hero__role" data-ar="متخصص في المحاسبة والتقنية | مطوّر أنظمة ERP">Accounting &amp; Technology Professional | ERP Developer</p>
+          <p class="hero__text" data-ar="أجمع بين المعرفة بالمحاسبة المالية، والخبرة في العمليات التجارية، ومهارات تطوير البرمجيات.">I combine financial accounting knowledge, business operations experience, and software development skills.</p>
+
+          <div class="btn-row">
+            <a class="btn btn--primary" href="#projects" data-ar="استعرض المشاريع">View Projects</a>
+            <a class="btn btn--ghost" data-cv href="Abdulaziz-Al-Oruwi-CV-EN.pdf" download target="_blank">
+              <svg class="icon" aria-hidden="true"><use href="#i-download"/></svg>
+              <span data-ar="تحميل السيرة الذاتية">Download CV</span>
+            </a>
+            <a class="btn btn--text" href="#contact" data-ar="تواصل معي">Contact Me</a>
+          </div>
+
+          <ul class="socials">
+            <li><a class="icon-btn" data-link="linkedin" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-linkedin"/></svg></a></li>
+            <li><a class="icon-btn" data-link="github" aria-label="GitHub" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg></a></li>
+          </ul>
+        </div>
+
+        <!-- Signature card: a profile written as a balanced journal entry -->
+        <aside class="ledger" data-reveal aria-label="Profile summary" data-ar-label="ملخص الملف المهني">
+          <div class="ledger__head">
+            <span class="ledger__avatar" id="avatar" aria-hidden="true">AA</span>
+            <div>
+              <p class="ledger__title" data-ar="قيد الملف المهني">Profile Journal Entry</p>
+              <p class="ledger__sub" data-ar="المحاسبة × البرمجة">Accounting × Code</p>
+            </div>
+          </div>
+          <dl class="ledger__rows">
+            <div class="ledger__row">
+              <dt data-ar="المحاسبة">Accounting</dt>
+              <dd data-ar="التسويات · الفواتير · التكاليف">Reconciliation · Invoices · Costs</dd>
+            </div>
+            <div class="ledger__row">
+              <dt data-ar="العمليات">Operations</dt>
+              <dd data-ar="الإشراف · المستودعات · المشتريات">Supervision · Warehouse · Procurement</dd>
+            </div>
+            <div class="ledger__row">
+              <dt data-ar="التقنية">Technology</dt>
+              <dd data-ar="أنظمة ERP · قواعد البيانات · APIs">ERP · Databases · APIs</dd>
+            </div>
+          </dl>
+          <p class="ledger__total">
+            <span data-ar="الأعمال + التقنية">Business + Technology</span>
+            <strong><span aria-hidden="true">✓</span> <span data-ar="قيد متوازن">Balanced</span></strong>
+          </p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 2. About -->
+    <section class="section section--alt" id="about" aria-labelledby="about-title">
+      <div class="container">
+        <header class="section__head" data-reveal>
+          <p class="eyebrow" data-ar="نبذة عني">About Me</p>
+          <h2 id="about-title" data-ar="من أنا؟">Who am I?</h2>
+        </header>
+        <div class="about">
+          <div class="prose" data-reveal>
+            <p data-ar="أنا عبدالعزيز علي العروي، متخصص في المحاسبة المالية ومهتم بتطوير البرمجيات وبناء الحلول التقنية وتحسين إجراءات العمل.">I am Abdulaziz Ali Al-Oruwi, a financial accounting specialist with an interest in software development, building technology solutions and improving business processes.</p>
+            <p data-ar="حاصل على دبلوم المحاسبة المالية من جامعة أم القرى، ولدي تجارب مهنية متنوعة في المجالات المالية والإدارية والتشغيلية والميدانية.">I hold a Financial Accounting Diploma from Umm Al-Qura University, and I have varied professional experience across financial, administrative, operational and field work.</p>
+            <p data-ar="بدأت مسيرتي المهنية باكتساب خبرة في الأعمال الميدانية والإشراف التشغيلي، حيث عملت مشرفاً ميدانياً في المنطقة المركزية، واكتسبت خبرة في متابعة سير العمل والتنسيق الميداني والإشراف على تنفيذ المهام.">I began my career in field work and operational supervision as a field supervisor in the Central Area, where I gained experience in following up workflows, coordinating on site and supervising task execution.</p>
+            <p data-ar="كما خضت تجربة التدريب في الإدارة المالية بأمانة العاصمة المقدسة، مما ساهم في تعزيز معرفتي بالإجراءات المالية والإدارية وطبيعة العمل المؤسسي.">I also trained in financial administration at the Holy Makkah Municipality, which strengthened my knowledge of financial and administrative procedures and of how institutions work.</p>
+            <p data-ar="واكتسبت كذلك خبرة في الأعمال التشغيلية والإشرافية من خلال عملي مع العكلوك، إلى جانب خبرتي في إدارة المستودعات والمخزون والمشتريات ومراجعة الفواتير ومتابعة التكاليف والعمليات المالية.">I gained further operational and supervisory experience through my work with Al-Aklouk, alongside my experience in managing warehouses, inventory and procurement, reviewing invoices, and tracking costs and financial operations.</p>
+            <p data-ar="وعلى الجانب التقني، أمتلك شغفاً بتطوير البرمجيات وبناء الأنظمة الرقمية، وعملت على تصميم وتطوير حلول تقنية لإدارة العمليات والمخزون والمشتريات والتكاليف والحجوزات، بما يساهم في تنظيم العمل وتقليل الإجراءات اليدوية وتحسين كفاءة الأداء.">On the technical side, I am passionate about software development and building digital systems. I have designed and developed solutions for managing operations, inventory, procurement, costs and reservations, helping to organize work, reduce manual steps and improve performance.</p>
+            <p data-ar="أهتم بتطوير تطبيقات الويب، وأنظمة ERP، وقواعد البيانات، وواجهات برمجة التطبيقات (APIs)، بالإضافة إلى أمن المعلومات واختبار الاختراق.">I am interested in developing web applications, ERP systems, databases and application programming interfaces (APIs), as well as information security and penetration testing.</p>
+            <p data-ar="أؤمن بأن الجمع بين المعرفة المالية والخبرة الميدانية والمهارات التقنية يمنحني قدرة على فهم تحديات العمل من جوانب متعددة وتحويلها إلى حلول عملية.">I believe that combining financial knowledge, field experience and technical skills lets me understand business challenges from several angles and turn them into practical solutions.</p>
+            <p data-ar="أسعى إلى مواصلة تطوير مهاراتي وخبراتي، والمساهمة في بناء بيئات عمل أكثر تنظيماً وكفاءة من خلال توظيف المحاسبة والإدارة والتقنية.">I aim to keep developing my skills and experience, and to help build better organized, more efficient workplaces by bringing together accounting, management and technology.</p>
+          </div>
+          <ul class="facts" data-reveal>
+            <li class="card fact">
+              <span class="card__icon"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg></span>
+              <div><h3 data-ar="الموقع">Location</h3><p data-ar="مكة المكرمة، المملكة العربية السعودية">Makkah, Saudi Arabia</p></div>
+            </li>
+            <li class="card fact">
+              <span class="card__icon"><svg class="icon" aria-hidden="true"><use href="#i-cap"/></svg></span>
+              <div><h3 data-ar="التعليم">Education</h3><p data-ar="دبلوم المحاسبة المالية – جامعة أم القرى">Financial Accounting Diploma – Umm Al-Qura University</p></div>
+            </li>
+            <li class="card fact">
+              <span class="card__icon"><svg class="icon" aria-hidden="true"><use href="#i-layers"/></svg></span>
+              <div><h3 data-ar="مجال التركيز">Focus</h3><p data-ar="المحاسبة وأنظمة ERP وإجراءات الأعمال">Accounting, ERP systems and business processes</p></div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Professional skills -->
+    <section class="section" id="skills" aria-labelledby="skills-title">
+      <div class="container">
+        <header class="section__head" data-reveal>
+          <p class="eyebrow" data-ar="المهارات المهنية">Professional Skills</p>
+          <h2 id="skills-title" data-ar="المحاسبة والعمليات">Accounting and operations</h2>
+        </header>
+        <ul class="grid grid--5">
+          <li class="card" data-reveal>
+            <span class="card__icon"><svg class="icon" aria-hidden="true"><use href="#i-calculator"/></svg></span>
+            <h3 data-ar="المحاسبة المالية">Financial Accounting</h3>
+            <p data-ar="تسجيل المعاملات المالية وتنظيمها وفق أسس محاسبية سليمة.">Recording and organizing financial transactions on sound accounting principles.</p>
+          </li>
+          <li class="card" data-reveal>
+            <span class="card__icon"><svg class="icon" aria-hidden="true"><use href="#i-box"/></svg></span>
+            <h3 data-ar="إدارة المخزون">Inventory Management</h3>
+            <p data-ar="متابعة أرصدة الأصناف وحركتها بدقة ووضوح.">Keeping track of stock levels and item movements accurately.</p>
+          </li>
+          <li class="card" data-reveal>
+            <span class="card__icon"><svg class="icon" aria-hidden="true"><use href="#i-warehouse"/></svg></span>
+            <h3 data-ar="عمليات المستودعات">Warehouse Operations</h3>
+            <p data-ar="تنظيم استلام المواد وتخزينها وصرفها.">Organizing the receiving, storage and issuing of materials.</p>
+          </li>
+          <li class="card" data-reveal>
+            <span class="card__icon"><svg class="icon" aria-hidden="true"><use href="#i-cart"/></svg></span>
+            <h3 data-ar="المشتريات">Procurement</h3>
+            <p data-ar="دعم دورة الشراء من طلب الاحتياج حتى الاستلام.">Supporting the purchasing cycle from request to receipt.</p>
+          </li>
+          <li class="card" data-reveal>
+            <span class="card__icon"><svg class="icon" aria-hidden="true"><use href="#i-invoice"/></svg></span>
+            <h3 data-ar="مطابقة الفواتير">Invoice Verification</h3>
+            <p data-ar="مراجعة الفواتير ومطابقتها مع المستندات المؤيدة.">Checking invoices against their supporting documents.</p>
+          </li>
+          <li class="card" data-reveal>
+            <span class="card__icon"><svg class="icon" aria-hidden="true"><use href="#i-scale"/></svg></span>
+            <h3 data-ar="التسويات المالية">Financial Reconciliation</h3>
+            <p data-ar="مطابقة السجلات المالية وتتبع الفروقات ومعالجتها.">Matching financial records and tracing differences.</p>
+          </li>
+          <li class="card" data-reveal>
+            <span class="card__icon"><svg class="icon" aria-hidden="true"><use href="#i-layers"/></svg></span>
+            <h3 data-ar="أنظمة ERP">ERP Systems</h3>
+            <p data-ar="ربط المحاسبة والمخزون والمشتريات ضمن نظام متكامل.">Connecting accounting, inventory and procurement in one system.</p>
+          </li>
+          <li class="card" data-reveal>
+            <span class="card__icon"><svg class="icon" aria-hidden="true"><use href="#i-trend"/></svg></span>
+            <h3 data-ar="تحسين إجراءات العمل">Business Process Improvement</h3>
+            <p data-ar="تبسيط خطوات العمل وتوضيحها ورفع كفاءتها.">Making workflows simpler, clearer and more efficient.</p>
+          </li>
+          <li class="card" data-reveal>
+            <span class="card__icon"><svg class="icon" aria-hidden="true"><use href="#i-coins"/></svg></span>
+            <h3 data-ar="متابعة التكاليف">Cost Tracking</h3>
+            <p data-ar="متابعة التكاليف والعمليات المالية المرتبطة بالعمل.">Following up costs and the related financial operations.</p>
+          </li>
+          <li class="card" data-reveal>
+            <span class="card__icon"><svg class="icon" aria-hidden="true"><use href="#i-clipboard"/></svg></span>
+            <h3 data-ar="الإشراف الميداني والتشغيلي">Field &amp; Operational Supervision</h3>
+            <p data-ar="متابعة سير العمل والتنسيق الميداني والإشراف على تنفيذ المهام.">Following up work, coordinating on site and supervising tasks.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 4. Technical skills -->
+    <section class="section section--alt" id="technical" aria-labelledby="technical-title">
+      <div class="container">
+        <header class="section__head" data-reveal>
+          <p class="eyebrow" data-ar="المهارات التقنية">Technical Skills</p>
+          <h2 id="technical-title" data-ar="بناء أنظمة تخدم العمل">Building systems that serve the business</h2>
+        </header>
+        <ul class="grid grid--3">
+          <li class="card" data-reveal>
+            <span class="card__icon"><svg class="icon" aria-hidden="true"><use href="#i-code"/></svg></span>
+            <h3 data-ar="تطوير البرمجيات">Software Development</h3>
+            <p data-ar="تطوير تطبيقات تحوّل متطلبات العمل إلى أدوات قابلة للاستخدام.">Developing applications that turn business requirements into usable tools.</p>
+          </li>
+          <li class="card" data-reveal>
+            <span class="card__icon"><svg class="icon" aria-hidden="true"><use href="#i-plug"/></svg></span>
+            <h3 data-ar="تطبيقات الويب وواجهات APIs">Web Applications &amp; APIs</h3>
+            <p data-ar="تطوير تطبيقات الويب وربط الأنظمة عبر واجهات برمجة التطبيقات.">Building web applications and connecting systems through APIs.</p>
+          </li>
+          <li class="card" data-reveal>
+            <span class="card__icon"><svg class="icon" aria-hidden="true"><use href="#i-database"/></svg></span>
+            <h3 data-ar="إدارة قواعد البيانات">Database Management</h3>
+            <p data-ar="تنظيم البيانات والمحافظة على دقتها وسهولة الوصول إليها.">Structuring data so it stays accurate and easy to reach.</p>
+          </li>
+          <li class="card" data-reveal>
+            <span class="card__icon"><svg class="icon" aria-hidden="true"><use href="#i-layers"/></svg></span>
+            <h3 data-ar="تطوير أنظمة ERP">ERP Development</h3>
+            <p data-ar="تطوير وحدات تربط العمليات التشغيلية بالعمليات المالية.">Building modules that link operations with financial processes.</p>
+          </li>
+          <li class="card" data-reveal>
+            <span class="card__icon"><svg class="icon" aria-hidden="true"><use href="#i-shield"/></svg></span>
+            <h3 data-ar="أمن المعلومات واختبار الاختراق">Information Security &amp; Penetration Testing</h3>
+            <p data-ar="مجال أهتم به إلى جانب تطوير الأنظمة.">An area of interest alongside system development.</p>
+          </li>
+          <li class="card" data-reveal>
+            <span class="card__icon"><svg class="icon" aria-hidden="true"><use href="#i-globe"/></svg></span>
+            <h3 data-ar="تقنيات الويب والأدوات">Web Technologies &amp; Tools</h3>
+            <ul class="tags" dir="ltr">
+              <li class="tag">HTML5</li>
+              <li class="tag">CSS3</li>
+              <li class="tag">JavaScript</li>
+              <li class="tag">Python</li>
+              <li class="tag">GitHub</li>
+            </ul>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 5. Projects (cards are generated from CONFIG.projects) -->
+    <section class="section" id="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <header class="section__head" data-reveal>
+          <p class="eyebrow" data-ar="المشاريع">Projects</p>
+          <h2 id="projects-title" data-ar="أنظمة للأعمال والتشغيل">Business and operations systems</h2>
+        </header>
+        <div class="filters" id="filters" role="group" aria-label="Filter projects" data-ar-label="تصفية المشاريع" data-reveal></div>
+        <p class="sr-only" id="filterStatus" role="status"></p>
+        <ul class="grid grid--3" id="projectGrid"></ul>
+        <noscript><p>Please enable JavaScript to view the projects.</p></noscript>
+      </div>
+    </section>
+
+    <!-- 6. Experience (generated from CONFIG.employment and CONFIG.experience) -->
+    <section class="section section--alt section--split" id="experience" aria-labelledby="experience-title">
+      <div class="container">
+        <header class="section__head" data-reveal>
+          <p class="eyebrow" data-ar="الخبرة">Experience</p>
+          <h2 id="experience-title" data-ar="مسيرتي المهنية">My professional journey</h2>
+        </header>
+        <ol class="timeline" id="timeline"></ol>
+      </div>
+    </section>
+
+    <!-- 7. Education -->
+    <section class="section section--split" id="education" aria-labelledby="education-title">
+      <div class="container">
+        <header class="section__head" data-reveal>
+          <p class="eyebrow" data-ar="التعليم">Education</p>
+          <h2 id="education-title" data-ar="المؤهل العلمي">Academic qualification</h2>
+        </header>
+        <article class="card education" data-reveal>
+          <span class="card__icon card__icon--lg"><svg class="icon" aria-hidden="true"><use href="#i-cap"/></svg></span>
+          <div>
+            <h3 data-ar="دبلوم المحاسبة المالية">Financial Accounting Diploma</h3>
+            <p data-ar="جامعة أم القرى · مكة المكرمة">Umm Al-Qura University · Makkah</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 8. Contact -->
+    <section class="section section--alt" id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <header class="section__head" data-reveal>
+          <p class="eyebrow" data-ar="تواصل">Contact</p>
+          <h2 id="contact-title" data-ar="لنتواصل">Let’s connect</h2>
+          <p class="section__lead" data-ar="للفرص المهنية في المحاسبة أو أنظمة ERP أو تطوير البرمجيات، يسعدني تواصلكم.">For opportunities in accounting, ERP systems or software development, I would be glad to hear from you.</p>
+        </header>
+
+        <ul class="contact-grid" data-reveal>
+          <li>
+            <a class="card contact" data-link="linkedin" target="_blank" rel="noopener noreferrer">
+              <span class="card__icon"><svg class="icon" aria-hidden="true"><use href="#i-linkedin"/></svg></span>
+              <span><strong>LinkedIn</strong><span data-ar="الملف المهني">Professional profile</span></span>
+            </a>
+          </li>
+          <li>
+            <a class="card contact" data-link="github" target="_blank" rel="noopener noreferrer">
+              <span class="card__icon"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg></span>
+              <span><strong>GitHub</strong><span data-ar="المشاريع والشيفرة">Code and projects</span></span>
+            </a>
+          </li>
+          <!-- Shown only when CONFIG.contact.email / phone are filled in -->
+          <li id="emailItem" hidden>
+            <a class="card contact" id="emailLink">
+              <span class="card__icon"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg></span>
+              <span><strong data-ar="البريد الإلكتروني">Email</strong><bdi id="emailText"></bdi></span>
+            </a>
+          </li>
+          <li id="phoneItem" hidden>
+            <a class="card contact" id="phoneLink">
+              <span class="card__icon"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg></span>
+              <span><strong data-ar="الهاتف">Phone</strong><bdi id="phoneText" dir="ltr"></bdi></span>
+            </a>
+          </li>
+          <li>
+            <div class="card contact">
+              <span class="card__icon"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg></span>
+              <span><strong data-ar="الموقع">Location</strong><span data-ar="مكة المكرمة، السعودية">Makkah, Saudi Arabia</span></span>
+            </div>
+          </li>
+        </ul>
+
+        <div class="btn-row btn-row--center" data-reveal>
+          <a class="btn btn--primary" data-cv href="Abdulaziz-Al-Oruwi-CV-EN.pdf" download target="_blank">
+            <svg class="icon" aria-hidden="true"><use href="#i-download"/></svg>
+            <span data-ar="تحميل السيرة الذاتية">Download CV</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>© <span id="year">2026</span> <span data-ar="عبدالعزيز علي العروي">Abdulaziz Ali Al-Oruwi</span></p>
+      <ul class="socials">
+        <li><a class="icon-btn" data-link="linkedin" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-linkedin"/></svg></a></li>
+        <li><a class="icon-btn" data-link="github" aria-label="GitHub" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg></a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <!-- Screenshot viewer -->
+  <dialog class="lightbox" id="lightbox" aria-labelledby="lightboxTitle">
+    <div class="lightbox__inner">
+      <div class="lightbox__bar">
+        <h2 class="lightbox__title" id="lightboxTitle"></h2>
+        <button class="icon-btn" id="lightboxClose" type="button" aria-label="Close" data-ar-label="إغلاق"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
+      </div>
+      <div class="lightbox__stage" id="lightboxStage" dir="rtl">
+        <img id="lightboxImg" alt="" width="1708" height="1068">
+      </div>
+      <div class="lightbox__bar">
+        <button class="icon-btn lightbox__arrow" id="lightboxPrev" type="button" aria-label="Previous screenshot" data-ar-label="اللقطة السابقة"><svg class="icon" aria-hidden="true"><use href="#i-prev"/></svg></button>
+        <p aria-live="polite"><span id="lightboxCaption"></span> · <bdi id="lightboxCount" dir="ltr"></bdi></p>
+        <button class="icon-btn lightbox__arrow" id="lightboxNext" type="button" aria-label="Next screenshot" data-ar-label="اللقطة التالية"><svg class="icon" aria-hidden="true"><use href="#i-next"/></svg></button>
+      </div>
+      <p class="lightbox__note" data-ar="الشاشات معروضة ببيانات تجريبية وليست سجلات حقيقية. اضغط على الصورة لتكبيرها.">Screens are shown with sample data, not real records. Tap the picture to zoom.</p>
+    </div>
+  </dialog>
+
+  <button class="to-top" id="toTop" type="button" aria-label="Back to top" data-ar-label="العودة إلى الأعلى">
+    <svg class="icon" aria-hidden="true"><use href="#i-up"/></svg>
+  </button>
+</body>
+</html>
